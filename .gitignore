@@ -1,0 +1,19 @@
+# Ignorar configuraciones con token o contraseñas
+config.json
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# Entorno virtual
+venv/
+.env/
+
+# Editor / IDE
+.idea/
+.vscode/
